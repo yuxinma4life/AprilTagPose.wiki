@@ -11,4 +11,5 @@ http://wiki.ros.org/camera_calibration/Tutorials/MonocularCalibration
 
 Rectify camera image with ros image_proc
 
+If you have AF_NET issue with transmission, do sudo service avahi-daemon restart
 
