@@ -12,7 +12,7 @@ http://wiki.ros.org/camera_calibration/Tutorials/MonocularCalibration
 
 Rectify camera image with ros image_proc
 
-ROS_NAMESPACE=my_camera rosrun image_proc image_proc
+ROS_NAMESPACE=usb_cam rosrun image_proc image_proc
 
 If you have AF_NET issue with transmission, do sudo service avahi-daemon restart
 
